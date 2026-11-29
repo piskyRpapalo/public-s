@@ -1,24 +1,24 @@
-# Plantilla de manifiesto de cambio · PROPUESTA, no autorización
+# Change manifest template · PROPOSAL, not authorization
 
 ```yaml
 manifest_version: "proposal/1"
-title: "CAMBIAR"
+title: "REPLACE"
 status: "PROPOSED"
-owner_role: "CAMBIAR"
+owner_role: "REPLACE"
 executor_identity: "NO_DATA(unassigned)"
 source_private_reference: "NO_DATA(not_verified)"
 baseline_commit: "NO_DATA(not_verified)"
-problem: "CAMBIAR"
+problem: "REPLACE"
 existing_components: []
-proposed_delta: "CAMBIAR"
+proposed_delta: "REPLACE"
 non_goals:
-  - "No duplicar MCP, APP, scheduler, base de datos o autoridad"
-  - "No ampliar grants por inferencia"
+  - "Do not duplicate MCP, APP, scheduler, database or authority"
+  - "Do not infer expanded grants"
 dependencies: []
 external_references: []
 license_review: "NO_DATA(not_reviewed)"
 risks: []
-rollback_plan: "CAMBIAR"
+rollback_plan: "REPLACE"
 metrics:
   useful_verified_units: "NO_DATA(not_measured)"
   human_attention_minutes: "NO_DATA(not_measured)"
@@ -30,15 +30,15 @@ tests:
   accessibility: []
 independent_judge: "PENDING"
 sovereign_decision: "PENDING"
-# Campos opcionales de Ideas26nov y Ronda 4, no permisos
+# Optional Ideas26nov and Round 4 fields, not permissions
 source_round: "NO_DATA(round4_not_received)"
 source_label: "SOURCE"   # SOURCE / VERIFIED / INFERENCE
 source_version: "NO_DATA(not_received)"
-unit_id: "NO_DATA(unassigned)"  # U11–U14 solo si aparecen en la fuente real
+unit_id: "NO_DATA(unassigned)"  # U11–U14 only if present in the actual source
 skills_schema_version: "PROPOSED"
 deny_conditions:
-  - "No hay autorización efectiva para actuar"
-  - "Falta prueba o atribución del iniciador"
+  - "No effective authorization to act"
+  - "Missing evidence or initiator attribution"
 prompt_version: "NO_DATA(not_modified)"
 md_files_touched: []
 baseline_prompt_digest: "NO_DATA(not_measured)"
@@ -63,34 +63,34 @@ merge_authorized: false
 deploy_authorized: false
 ```
 
-## Puertas de decisión
+## Decision gates
 
-1. Investigar y contrastar con código existente.
-2. Acreditar baseline y fuente exacta en el entorno privado.
-3. Revisar licencia, seguridad, accesibilidad y costes.
-4. Reservar propietario/archivos sin duplicidad.
-5. Aprobar manifiesto por el Soberano.
-6. Construir unidad pequeña y reversible en rama privada.
-7. Juez independiente reproduce pruebas sobre HEAD exacto.
-8. El Soberano conserva las decisiones reservadas de firma, merge y despliegue.
+1. Research and compare with existing code.
+2. Establish the baseline and exact source in the private environment.
+3. Review licensing, safety, accessibility and costs.
+4. Reserve ownership and files without duplication.
+5. Obtain Sovereign approval of the manifest.
+6. Build a small, reversible unit on a private branch.
+7. An independent judge reproduces tests against the exact HEAD.
+8. The Sovereign retains reserved signature, merge and deployment decisions.
 
-**Nunca convertir la aprobación de un estudio público en permiso para modificar el repositorio privado.**
+**Never treat approval of public research as permission to modify a private repository.**
 
-## Extensión opcional · Ronda 4 visual, cine y continuidad
+## Optional extension · Round 4 vision, cinema and continuity
 
-La [guía de Ronda 4](PREPARACION-IDEAS26NOV-RONDA4-VISUAL-ECOSISTEMA-2026-11-26.md) **no modifica el contrato privado**. Para proponer una pieza visual o transferencia entre repositorios, anexar estos campos al manifiesto de ejemplo y conservar el resto del gate:
+The [Round 4 guide](PREPARACION-IDEAS26NOV-RONDA4-VISUAL-ECOSISTEMA-2026-11-26.md) **does not modify the private contract**. To propose a visual unit or cross-repository transfer, append these fields to the example manifest and retain the remaining gate:
 
 ```yaml
-idea_source: "Ideas26nov Parte 4 | NO_DATA(source_not_received)"
+idea_source: "Ideas26nov Part 4 | NO_DATA(source_not_received)"
 source_label: "SOURCE | VERIFIED | INFERENCE"
 domain: "visual_identity | cine_local | repo_continuity | other"
-consumer_repo: "repositorio público o referencia no sensible"
-producer_repo: "referencia de origen revisada, sin ruta privada"
-owner_existing: "titular del producto, no nuevo proceso"
+consumer_repo: "public repository or non-sensitive reference"
+producer_repo: "reviewed source reference, without a private path"
+owner_existing: "existing product owner, not a new process"
 role_candidate: "S | T | none" # S/T PROPOSED
-reuse_justification: "qué pipeline/componente existente evita duplicación"
+reuse_justification: "which existing pipeline or component avoids duplication"
 artifact_kind: "real_capture | diagram | storyboard_fixture | video | report"
-artifact_origin: "versión/commit/digest y fecha o NO_DATA(cause)"
+artifact_origin: "version/commit/digest and date or NO_DATA(cause)"
 is_simulated: true
 event_receipt_verified: "NO_DATA(not_verified)"
 release_provenance: "NO_DATA(not_verified)"
@@ -112,8 +112,8 @@ benefit_metric:
   visually_accessible_share: "NO_DATA(not_measured)"
 ```
 
-**Condiciones especiales:** S/T son candidaturas, nunca identidades autorizadas por un campo YAML. L conserva su rol de juicio de utilidad. CineK mantiene gobierno independiente; cualquier convergencia o archivo requiere otro proceso de decisión. No usar eventos reales sin permiso, ni gastar GPU o publicar contenido porque haya pasado una prueba de storyboard. La Parte 4 no está recibida; tampoco se presuponen los contratos U11–U14.
+**Special conditions:** S/T are candidates, never identities authorized by a YAML field. L retains its utility judgment role. CineK retains independent governance; any convergence or archiving requires a separate decision process. Do not use real events without permission or consume GPU resources or publish content merely because a storyboard test passed. At this historical research cut, Part 4 was not received; do not assume U11–U14 contracts.
 
-## Campos del traspaso de ronda 4
+## Round 4 handoff fields
 
-Los campos anteriores son **opciones de estudio** para [la guía general Ronda 4](PREPARACION-IDEAS26NOV-RONDA4-2026-11-26.md) y el [complemento visión/CineK](PREPARACION-IDEAS26NOV-RONDA4-VISUAL-ECOSISTEMA-2026-11-26.md), no una especificación de runtime. Un nombre de rol candidato no lo instala, ni un digest equivale a firma. Si la futura fuente no define U11–U14, mantener `NO_DATA(source_round4_U11_U14_text_not_received)`. Antes de modificar el contrato privado se requiere diff contra HEAD real, propietario, revisión independiente y decisión soberana separada. No activar S/T ni alterar la autonomía de CineK por rellenar una plantilla.
+The fields above are **research options** for the [general Round 4 guide](PREPARACION-IDEAS26NOV-RONDA4-2026-11-26.md) and the [vision/CineK supplement](PREPARACION-IDEAS26NOV-RONDA4-VISUAL-ECOSISTEMA-2026-11-26.md), not a runtime specification. Naming a candidate role does not install it, and a digest is not a signature. If a future source does not define U11–U14, retain `NO_DATA(source_round4_U11_U14_text_not_received)`. Before modifying a private contract, require a diff against actual HEAD, ownership, independent review and a separate Sovereign decision. Completing a template does not activate S/T or change CineK autonomy.
