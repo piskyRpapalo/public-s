@@ -4,6 +4,8 @@
 
 ## Public research direction · 29 November 2026
 
+[Browse the static HTML index source](index.html). GitHub Pages was disabled at the 29 November source check; this repository does not claim a separately served website. The historical 22-repository figure includes private repositories; it is not the externally visible repository count. Current independently measured public file and language coverage is NO_DATA.
+
 [Native intelligence, networking and external observation](PUBLIC-RESEARCH-DIRECTION-2026-11-29.md) · research direction and proposed Q specialty; no runtime activation or release claim.
 
 ## Ideas26nov · Part 3 and Addendum A3 cross-checked
@@ -61,7 +63,7 @@ This is the intended architecture, **not proof of end-to-end operation**.
 | C · Memory | Dependency graph and recovery | SWARM graph, GitHub, CAMALEÓN | Reconcile duplicate changes with integrated PRs |
 | D · Judge | Independent audit | GitHub, CI, receipts, authorized diagnostics | R5 HOLD; incomplete acceptance |
 | E · MCP Flow | Inventories, transport and sessions | Native MCP, diagnostics | Pagination built and tested in fixtures; connected service and freshness not fully established |
-| F · Concurrency | Efficient scheduling and parallelism | Existing scheduler, metrics | Attributable cost and energy missing |
+| F · VECTOR (concurrency) | Efficient scheduling and parallelism | Existing scheduler, metrics | Attributable cost and energy missing |
 | G · Experts | Specialist and model selection and evaluation | Evaluation harness, model catalog | Comparative benefit not established |
 | ACHO · Accessibility | Voice, accessibility and state projection | APP, voice, state sources | End-to-end voice/screen/machine parity not established |
 | I · APP Bridge | Visual SWARM and APP integration | APP Talk/plan, tests, receipts | Displaying roles does not prove connected agents |
@@ -73,7 +75,7 @@ This is the intended architecture, **not proof of end-to-end operation**.
 | P · Policy | Delegation limits and deterministic policy | Contracts, fixtures | Proposed, not a verified autonomous agent |
 | R · Red Team | Conceptual alias of J | Same as J | Not another agent; avoid double counting |
 
-*These tools are relevant to the architecture, **not confirmed individual permissions**. The twelve reference domains include NEXO-09; L/M/P are proposals, R is an alias, and ACHO is the canonical accessibility identity.*
+*These tools are relevant to the architecture, **not confirmed individual permissions**. The twelve reference domains displayed by the HTML index include NEXO-09; F · VECTOR denotes concurrency. L/M/P and N/O are research proposals, R is an alias, and ACHO is the canonical accessibility identity. The index is not a current roster or an execution count.*
 
 ## Common capabilities and limits
 
