@@ -2,6 +2,10 @@
 
 **Documento divulgativo y saneado.** No es un espejo del repositorio privado, no contiene credenciales, direcciones de hosts, sesiones, instrucciones operativas ni autorizaciones. La eliminación posterior de un repositorio público no elimina copias, forks o cachés.
 
+## Public research direction · 29 November 2026
+
+[Native intelligence, networking and external observation](PUBLIC-RESEARCH-DIRECTION-2026-11-29.md) · research direction and proposed Q specialty; no runtime activation or release claim.
+
 ## Ideas26nov · Parte 3 y Adenda A3 contrastadas
 
 **[Síntesis de la Parte 3/3, Adenda A3 y diferencias con el sistema existente](IDEAS26NOV-V03-PARTE3-SINTESIS-PUBLICA-2026-11-26.md)**. Recupera los patrones U7 MCP Tasks, U8 evolución revisada, U9 aislamiento/ARIA y U10 CAMALEÓN propuesto, además de cinco líneas defensivas A3 y la skill `o.secret_detection` que faltaba en el resumen de Parte 2. **No se ha sustituido el contrato CAMALEÓN ni instalado un servicio.**
